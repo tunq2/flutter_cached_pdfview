@@ -25,6 +25,7 @@ class PDF {
     this.fitPolicy = FitPolicy.WIDTH,
     this.preventLinkNavigation = false,
     this.backgroundColor,
+    this.enableTextSelection = true,
   });
 
   ///enable or disable Swipe
@@ -61,6 +62,10 @@ class PDF {
   final LinkHandlerCallback? onLinkHandler;
 
   final Color? backgroundColor;
+
+  /// Fork: passed to [PDFView.enableTextSelection] of the forked
+  /// flutter_pdfview (iOS only; false blocks selecting and copying text).
+  final bool enableTextSelection;
 
   /// Which gestures should be consumed by the pdf view.
   ///

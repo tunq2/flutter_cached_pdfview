@@ -39,6 +39,7 @@ class PDFViewWrapper extends StatelessWidget {
       fitPolicy: pdf.fitPolicy,
       preventLinkNavigation: pdf.preventLinkNavigation,
       backgroundColor: pdf.backgroundColor,
+      enableTextSelection: pdf.enableTextSelection,
     );
   }
 }
